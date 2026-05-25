@@ -1,0 +1,6 @@
+Starting the MongoMemoryServer Instance failed, enable debug log for more information. Error:
+ GenericMMSError: Instance failed to start within 10000ms
+    at Timeout.<anonymous> (C:\Users\ZD337XG\mern-ecommerce\server\node_modules\mongodb-memory-server-core\lib\util\MongoInstance.js:149:29)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+Error: Instance failed to start within 10000ms
